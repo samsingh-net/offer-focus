@@ -1,0 +1,44 @@
+{
+  "name": "offer-focus",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offer Focus: a free, privacy-first, in-browser tool that helps new grads compare job offers and decide.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "audit:deps": "npm audit && npm audit signatures"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "5.3.0",
+    "@fontsource/barlow-condensed": "5.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.2.1",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.0"
+  },
+  "overrides": {
+    "@jridgewell/resolve-uri": "3.1.2",
+    "@rolldown/pluginutils": "1.0.1",
+    "@tybys/wasm-util": "0.10.4",
+    "csstype": "3.2.3",
+    "postcss": "8.5.32",
+    "rolldown": "1.2.18",
+    "source-map-js": "1.2.2",
+    "tinybench": "6.2.3"
+  }
+}

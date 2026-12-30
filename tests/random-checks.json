@@ -1,0 +1,324 @@
+[
+  {
+    "metroId": "seattle",
+    "reviewer": "GA/AZ/NC/WA checker",
+    "inputs": {
+      "base": 148300,
+      "bonusPct": 12,
+      "signOn": 25000,
+      "relocation": 7500,
+      "rsuIncome": 31250,
+      "healthPremiumMonthly": 175
+    },
+    "wages": 227746,
+    "federalIncomeTax": 43259.72,
+    "socialSecurity": 11922.6,
+    "medicare": 3552.03,
+    "stateIncomeTax": 0,
+    "localTax": 0,
+    "statePayroll": 2810.14,
+    "sources": [
+      "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+      "https://paidleave.wa.gov/app/uploads/2025/12/Paycheck-insert-2026-1.pdf",
+      "https://wacaresfund.wa.gov/employers/",
+      "https://dor.wa.gov/taxes-rates/income-tax"
+    ]
+  },
+  {
+    "metroId": "phoenix",
+    "reviewer": "GA/AZ/NC/WA checker",
+    "inputs": {
+      "base": 91400,
+      "bonusPct": 8,
+      "signOn": 10000,
+      "relocation": 4200,
+      "rsuIncome": 12600,
+      "healthPremiumMonthly": 120
+    },
+    "wages": 124072,
+    "federalIncomeTax": 18185.34,
+    "socialSecurity": 7692.46,
+    "medicare": 1799.04,
+    "stateIncomeTax": 2708.05,
+    "localTax": 0,
+    "statePayroll": 0,
+    "difference": "The checker's main answer was $2,699.30, using a $16,100 Arizona standard deduction inferred from the statute's inflation rule. The only figure Arizona has published is $15,750 (2025), which the app uses; the checker's own alternative with $15,750 is $2,708.05 and that is what is asserted here. The gap is $8.75.",
+    "sources": [
+      "https://azdor.gov/sites/default/files/document/FORMS_INDIVIDUAL_2026_140ESBooklet.pdf",
+      "https://azdor.gov/sites/default/files/document/IND_Updates-2602.pdf",
+      "https://www.azleg.gov/legtext/57leg/2R/laws/0140.pdf"
+    ]
+  },
+  {
+    "metroId": "tampa",
+    "reviewer": "TX/FL and high-income checker",
+    "inputs": {
+      "base": 118350,
+      "bonusPct": 12,
+      "signOn": 15500,
+      "relocation": 6250,
+      "rsuIncome": 22400,
+      "healthPremiumMonthly": 185
+    },
+    "wages": 174482,
+    "federalIncomeTax": 30250.68,
+    "socialSecurity": 10817.88,
+    "medicare": 2529.99,
+    "stateIncomeTax": 0,
+    "localTax": 0,
+    "statePayroll": 0,
+    "sources": [
+      "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "https://www.irs.gov/taxtopics/tc751",
+      "https://www.irs.gov/taxtopics/tc560",
+      "https://floridarevenue.com/Forms_library/current/brochure/gt800025.pdf"
+    ]
+  },
+  {
+    "metroId": "new-york",
+    "reviewer": "TX/FL and high-income checker",
+    "inputs": {
+      "base": 198600,
+      "bonusPct": 20,
+      "signOn": 15000,
+      "relocation": 3900,
+      "rsuIncome": 28000,
+      "healthPremiumMonthly": 210
+    },
+    "wages": 282700,
+    "federalIncomeTax": 60891.5,
+    "socialSecurity": 11922.6,
+    "medicare": 4843.45,
+    "stateIncomeTax": 18817.05,
+    "localTax": 9902.42,
+    "statePayroll": 443.11,
+    "sources": [
+      "https://www.tax.ny.gov/pdf/2026/inc/it2105i_2026.pdf",
+      "https://www.tax.ny.gov/pdf/current_forms/it/it201i.pdf",
+      "https://paidfamilyleave.ny.gov/2026",
+      "https://www.wcb.ny.gov/content/main/DisabilityBenefits/employee-disability-benefits.jsp"
+    ]
+  },
+  {
+    "metroId": "st-louis",
+    "reviewer": "MN/MO/MI/CO checker",
+    "inputs": {
+      "base": 78400,
+      "bonusPct": 8,
+      "signOn": 7500,
+      "relocation": 3200,
+      "rsuIncome": 0,
+      "healthPremiumMonthly": 142
+    },
+    "wages": 93668,
+    "federalIncomeTax": 11496.46,
+    "socialSecurity": 5807.42,
+    "medicare": 1358.19,
+    "stateIncomeTax": 3384.1575,
+    "localTax": 936.68,
+    "statePayroll": 0,
+    "sources": [
+      "https://dor.mo.gov/forms/4282_2026.pdf",
+      "https://revisor.mo.gov/main/OneSection.aspx?section=143.171",
+      "https://www.stlouis-mo.gov/government/departments/collector/earnings-tax/individual-earnings-tax-info.cfm"
+    ],
+    "difference": "The checker reported $3,382.28. Its own working multiplies 4.7% x 66,365.46 and writes 3,119.2766; the product is 3,119.1766, so the correct total is 263 + 3,119.18 = $3,382.18, which is what the app gives. A 10-cent arithmetic slip by the checker, not a difference in method."
+  },
+  {
+    "metroId": "denver",
+    "reviewer": "MN/MO/MI/CO checker",
+    "inputs": {
+      "base": 168900,
+      "bonusPct": 15,
+      "signOn": 30000,
+      "relocation": 6500,
+      "rsuIncome": 52000,
+      "healthPremiumMonthly": 215
+    },
+    "wages": 280155,
+    "federalIncomeTax": 60030.6,
+    "socialSecurity": 11922.6,
+    "medicare": 4783.64,
+    "stateIncomeTax": 11618.42,
+    "localTax": 69,
+    "statePayroll": 811.8,
+    "sources": [
+      "https://tax.colorado.gov/individual-income-tax-guide",
+      "https://content.govdelivery.com/accounts/CODLE/bulletins/42ffc1a",
+      "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/Our-Divisions/Treasury/Business-Tax-Information"
+    ]
+  },
+  {
+    "metroId": "boston",
+    "reviewer": "PA/MA/DC/MD checker",
+    "inputs": {
+      "base": 112350,
+      "bonusPct": 12,
+      "signOn": 15000,
+      "relocation": 4500,
+      "rsuIncome": 0,
+      "healthPremiumMonthly": 185
+    },
+    "wages": 143112,
+    "federalIncomeTax": 22721.88,
+    "socialSecurity": 8872.94,
+    "medicare": 2075.12,
+    "stateIncomeTax": 6835.6,
+    "localTax": 0,
+    "statePayroll": 658.32,
+    "note": "The checker could not open mass.gov and took the 5% rate, $4,400 exemption and 0.46% paid-leave rate from search summaries. Those three figures were separately read on mass.gov in a browser on 2026-11-22 (see docs/DATA-SOURCES.md).",
+    "sources": [
+      "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter62/Section3",
+      "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter62/Section4"
+    ]
+  },
+  {
+    "metroId": "baltimore",
+    "reviewer": "PA/MA/DC/MD checker",
+    "inputs": {
+      "base": 187300,
+      "bonusPct": 18,
+      "signOn": 22500,
+      "relocation": 7250,
+      "rsuIncome": 41800,
+      "healthPremiumMonthly": 240
+    },
+    "wages": 289684,
+    "federalIncomeTax": 63335.9,
+    "socialSecurity": 11922.6,
+    "medicare": 5007.58,
+    "stateIncomeTax": 14846.33,
+    "localTax": 9161.09,
+    "statePayroll": 0,
+    "sources": [
+      "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/memos/2026/payroll-changes-effective-january-1-2026.pdf",
+      "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
+      "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf"
+    ]
+  },
+  {
+    "metroId": "new-york",
+    "reviewer": "NY/CA/IL checker",
+    "inputs": {
+      "base": 148300,
+      "bonusPct": 12,
+      "signOn": 35500,
+      "relocation": 7250,
+      "rsuIncome": 31400,
+      "healthPremiumMonthly": 215
+    },
+    "wages": 237666,
+    "federalIncomeTax": 46434.12,
+    "socialSecurity": 11922.6,
+    "medicare": 3785.15,
+    "stateIncomeTax": 14596.75,
+    "localTax": 8196.58,
+    "statePayroll": 443.11,
+    "sources": [
+      "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "https://www.tax.ny.gov/pdf/current_forms/it/it2105i.pdf",
+      "https://www.tax.ny.gov/pdf/current_forms/it/it201i.pdf",
+      "https://www.dfs.ny.gov/apps-and-licensing/health-insurers/pfl-rate-decision-2026-page"
+    ]
+  },
+  {
+    "metroId": "san-diego",
+    "reviewer": "NY/CA/IL checker",
+    "inputs": {
+      "base": 112600,
+      "bonusPct": 8,
+      "signOn": 10000,
+      "relocation": 0,
+      "rsuIncome": 14200,
+      "healthPremiumMonthly": 140
+    },
+    "wages": 144128,
+    "federalIncomeTax": 22965.72,
+    "socialSecurity": 8935.94,
+    "medicare": 2089.86,
+    "stateIncomeTax": 9014.76,
+    "localTax": 0,
+    "statePayroll": 1873.66,
+    "difference": "The checker could not open the Franchise Tax Board site and used California's 2025 schedule, standard deduction ($5,706) and exemption credit ($153), giving $9,158.88. The app uses the 2026 figures the FTB published in October 2026 ($5,900 deduction, $158 credit, indexed brackets): 3,310.88 + 9.3% x (138,228 - 75,197) - 158 = $9,014.76, which is asserted here. So this case checks federal tax, payroll taxes and SDI independently, but not California's 2026 schedule. That schedule is covered by the official-figure tests in tax.test.ts.",
+    "sources": [
+      "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+      "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/26methb.pdf",
+      "https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/"
+    ]
+  },
+  {
+    "metroId": "chicago",
+    "reviewer": "IL/MN/PA checker",
+    "inputs": {
+      "base": 78400,
+      "bonusPct": 8,
+      "signOn": 12500,
+      "relocation": 4200,
+      "rsuIncome": 9300,
+      "healthPremiumMonthly": 143
+    },
+    "wages": 108956,
+    "federalIncomeTax": 14859.82,
+    "socialSecurity": 6755.27,
+    "medicare": 1579.86,
+    "stateIncomeTax": 5248.53,
+    "localTax": 0,
+    "statePayroll": 0,
+    "sources": [
+      "https://www.irs.gov/irb/2025-45_IRB",
+      "https://tax.illinois.gov/research/publications/bulletins/fy-2026-15.html",
+      "https://tax.illinois.gov/research/taxrates/income.html"
+    ]
+  },
+  {
+    "metroId": "minneapolis",
+    "reviewer": "IL/MN/PA checker",
+    "inputs": {
+      "base": 187300,
+      "bonusPct": 20,
+      "signOn": 25000,
+      "relocation": 7500,
+      "rsuIncome": 52800,
+      "healthPremiumMonthly": 215
+    },
+    "wages": 307480,
+    "federalIncomeTax": 69564.5,
+    "socialSecurity": 11922.6,
+    "medicare": 5425.78,
+    "stateIncomeTax": 23271.12,
+    "localTax": 0,
+    "statePayroll": 814,
+    "note": "This case found a real difference. The app capped Minnesota Paid Leave at the $184,500 Social Security base ($811.80). Minnesota's own 2026 documents print a $185,000 cap ($814.00). The app was changed to $185,000.",
+    "sources": [
+      "https://www.revenue.state.mn.us/mndor-pp/21641",
+      "https://www.revenue.state.mn.us/sites/default/files/2025-12/inflation-adjusted-amounts-2026.pdf",
+      "https://www.revisor.mn.gov/statutes/cite/290.0123",
+      "https://dli.mn.gov/sites/default/files/pdf/June_2026_LS_Paid_Leave)Webinar.pdf"
+    ]
+  },
+  {
+    "metroId": "philadelphia",
+    "reviewer": "IL/MN/PA checker",
+    "inputs": {
+      "base": 121600,
+      "bonusPct": 12,
+      "signOn": 15000,
+      "relocation": 6000,
+      "rsuIncome": 31500,
+      "healthPremiumMonthly": 189
+    },
+    "wages": 186424,
+    "federalIncomeTax": 33116.76,
+    "socialSecurity": 11558.288,
+    "medicare": 2703.15,
+    "stateIncomeTax": 5723.22,
+    "localTax": 6962.94,
+    "statePayroll": 130.5,
+    "sources": [
+      "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/personal-income-tax",
+      "https://www.phila.gov/services/payments-assistance-taxes/income-taxes/earnings-tax-employees/",
+      "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding.html"
+    ]
+  }
+]
